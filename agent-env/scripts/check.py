@@ -9,7 +9,7 @@ import tomllib
 repo = Path(__file__).resolve().parents[1]
 manifest = json.loads((repo / "manifest.json").read_text())
 names = manifest["skills"]
-assert len(names) == len(set(names)) == 35, "Expected 35 distinct selected skills."
+assert len(names) == len(set(names)) == 36, "Expected 36 distinct selected skills."
 assert set(names) == {p.name for p in (repo / "skills").iterdir() if p.is_dir()}
 for name in names:
     text = (repo / "skills" / name / "SKILL.md").read_text()

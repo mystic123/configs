@@ -15,6 +15,7 @@
     "implement",
     "improve-codebase-architecture",
     "pawel-design-doc-writer",
+    "pawel-writer",
     "plannotator",
     "plannotator-annotate",
     "plannotator-last",
@@ -186,7 +187,8 @@
   },
   "local-skills": [
     "creating-skills",
-    "pawel-design-doc-writer"
+    "pawel-design-doc-writer",
+    "pawel-writer"
   ],
   "plannotator-customizations": [
     "Common plain-instruction launchers for Claude and Codex",

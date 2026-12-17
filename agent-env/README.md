@@ -1,7 +1,7 @@
 # Agent environment for SSH
 
 Personal, generic Claude Code and Codex setup. This repo contains instructions,
-35 skills, CLI preferences, Plannotator settings, and a small shell/Git setup.
+36 skills, CLI preferences, Plannotator settings, and a small shell/Git setup.
 It assumes that the remote host has no browser automation.
 
 The repo contains no credentials, keys, auth caches, browser profiles, service
@@ -71,7 +71,7 @@ an empty directory, use `./install.sh --home /tmp/agent-env-trial`.
 
 The installer:
 
-- Links the 35 canonical skill folders into `~/.agents/skills` for Codex and
+- Links the 36 canonical skill folders into `~/.agents/skills` for Codex and
   `~/.claude/skills` for Claude. It leaves other skill names in place.
 - Links one shared prompt to `~/.claude/CLAUDE.md` and the Codex home `AGENTS.md`.
 - Adds the Claude writing agent.
